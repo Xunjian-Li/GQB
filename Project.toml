@@ -1,0 +1,14 @@
+name = "GQLB"
+uuid = "82d5347c-77c4-4a44-bd72-6dc563c523a1"
+authors = ["caleblee "]
+version = "0.1.0"
+
+[deps]
+NamedArrays = "86f7a689-2022-50b4-a561-43c23ac3c673"
+Optim = "429524aa-4258-5aef-a3af-852621145aeb"
+Roots = "f2b01f46-fcfa-551c-844a-d8ac1e96c665"
+
+[compat]
+NamedArrays = "0.10.4"
+Optim = "1.13.2"
+Roots = "2.2.10"
